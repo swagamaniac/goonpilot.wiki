@@ -19,6 +19,9 @@ To stop it, close the window or press `Ctrl+C`.
 
 ## macOS
 
+<details>
+<summary><b>Show macOS steps</b> (untested)</summary>
+
 > ⚠️ **Untested.** These steps should work but nobody has tried them on a Mac yet. If something breaks, please [open an issue](https://github.com/swagamaniac/goonpilot/issues) with your macOS version, Mac type (Apple Silicon or Intel) and the error text.
 
 **1. Install Node.js 18 or newer.** Pick one:
@@ -52,14 +55,21 @@ If macOS asks whether `node` may accept incoming network connections, **Deny** i
 
 To stop it, press `Ctrl+C` in Terminal. Next time you only need steps 3 to 5.
 
+</details>
+
 ---
 
 ## Linux
+
+<details>
+<summary><b>Show Linux steps</b></summary>
 
 1. Install Node.js 18+ from your package manager or https://nodejs.org, and check it with `node -v`.
 2. `git clone https://github.com/swagamaniac/goonpilot.git && cd goonpilot`
 3. `node server.mjs`
 4. Open **http://localhost:8787**.
+
+</details>
 
 ---
 
