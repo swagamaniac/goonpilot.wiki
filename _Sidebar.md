@@ -1,7 +1,13 @@
-**Goonpilot**
-- [[Home]]
+**[[Home]]**
+
+**Getting started**
 - [[Setup]]
 - [[Phone]]
+
+**Features**
 - [[Image analysis|Image-analysis]]
 - [[Favorites and data|Favorites-and-data]]
+
+**Help**
 - [[Troubleshooting]]
+- [Open an issue](https://github.com/swagamaniac/goonpilot/issues)
