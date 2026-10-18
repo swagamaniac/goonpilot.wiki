@@ -1,0 +1,4 @@
+- **"node is not recognized" / "command not found":** install Node.js and open a new terminal.
+- **Port already in use:** another copy is running. Close it, or start with `PORT=8788 node server.mjs` (Windows: `set PORT=8788` first).
+- **A site returns an error:** add your login for it ([[Setup]], step 3).
+- **Phone can't connect:** Tailscale must be on for both devices and the server must be running.
