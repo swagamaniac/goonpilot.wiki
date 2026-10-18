@@ -62,7 +62,9 @@ To stop it, press `Ctrl+C` in Terminal. Next time you only need steps 3 to 5.
 ## Linux
 
 <details>
-<summary><b>Show Linux steps</b></summary>
+<summary><b>Show Linux steps</b> (untested)</summary>
+
+> ⚠️ **Untested.** These steps should work but nobody has tried them on Linux yet. If something breaks, please [open an issue](https://github.com/swagamaniac/goonpilot/issues) with your distro, Node version and the error text.
 
 1. Install Node.js 18+ from your package manager or https://nodejs.org, and check it with `node -v`.
 2. `git clone https://github.com/swagamaniac/goonpilot.git && cd goonpilot`
