@@ -75,7 +75,7 @@ To stop it, press `Ctrl+C` in Terminal. Next time you only need steps 3 to 5.
 
 ## Logins (optional)
 
-Every site is tried with public access first. If a site refuses (rule34 usually wants a key), add your own keys:
+Every site is tried with public access first. If a site refuses (rule34 usually wants a key), add your own keys. The easy way: open **Settings** in the app on the computer running the server, fill in the fields for that site and press **Save**. Or by hand:
 
 1. Copy `.dev.vars.example` to `.dev.vars` in the project folder.
 2. Fill in what you have, one `KEY=value` per line:
