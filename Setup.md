@@ -18,6 +18,21 @@ cd <the folder>
 
 Then open **http://localhost:8787**. Stop it with `Ctrl+C` (or close the window on Windows).
 
+## macOS step by step
+> **Untested.** Nobody has run this on a Mac yet. If something here doesn't work, please [open an issue](https://github.com/swagamaniac/goonpilot/issues) with what you ran and the error.
+
+There is nothing to build or compile: it's plain JavaScript run by Node.js.
+
+1. **Install Node.js 18+.** Either the macOS installer from https://nodejs.org (LTS), or with [Homebrew](https://brew.sh): `brew install node`
+2. **Check it:** open Terminal and run `node -v`. It should print `v18` or higher.
+3. **Get the project:** download the ZIP from GitHub and double-click it to unzip, or `git clone` it (see step 1 above).
+4. **Open Terminal in the folder:** type `cd ` (with a space), drag the project folder onto the Terminal window, press Enter.
+5. **Start it:** `node server.mjs`
+6. **Open** http://localhost:8787 in Safari, Chrome or Firefox.
+7. **Stop it** with `Ctrl+C` in Terminal. Next time, repeat steps 4 and 5.
+
+If macOS asks whether `node` may accept incoming network connections, you can click *Deny*: the server only listens on your own computer.
+
 ## 3. Logins (optional)
 Every site is tried with public access first. If a site refuses (rule34 usually wants a key), add your own keys:
 
@@ -27,3 +42,6 @@ Every site is tried with public access first. If a site refuses (rule34 usually 
 3. Restart the server.
 
 The file stays on your computer, is never sent to the browser, and is ignored by git.
+
+## 4. Image analysis (optional)
+The app can tag pictures with a local AI model to improve "For you". It's off by default; see [[Image analysis|Image-analysis]] for how to turn it on.
