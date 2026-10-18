@@ -5,6 +5,7 @@
 - [[Phone]]
 
 **Features**
+- [[Gestures]]
 - [[Image analysis|Image-analysis]]
 - [[Favorites and data|Favorites-and-data]]
 

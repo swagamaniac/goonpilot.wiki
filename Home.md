@@ -17,6 +17,7 @@ First time? Go to **[[Setup]]**.
 |---|---|
 | **[[Setup]]** | Install Node.js, get the code, start it, optional logins (Windows, macOS, Linux) |
 | **[[Phone]]** | Open it on your phone or tablet through Tailscale |
+| **[[Gestures]]** | Swipes, taps and pinches on phones and tablets |
 | **[[Image analysis\|Image-analysis]]** | Optional local AI tagging to improve "For you" |
 | **[[Favorites and data\|Favorites-and-data]]** | Downloads, new-post checks, where your data is stored |
 | **[[Troubleshooting]]** | Common problems and fixes |
